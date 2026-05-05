@@ -1,0 +1,45 @@
+<head>
+<link rel="stylesheet" href="css/style.css">
+
+
+
+<nav>
+<p>
+<a href = "index.html"> Главная страница</a>
+</p>
+<p>
+<a href = "gallery.html"> Галлерея</a>
+</p>
+<p>
+<a href = "table.html"> Таблица</a>
+</p>
+<p>
+<a href = "form.html"> Тест</a>
+</p>
+</nav>
+</head>
+<body>
+
+<h1>Тест по Minecraft</h1>
+
+<p>Кто создал Minecraft?</p>
+<button onclick="checkAnswer(true)">Notch</button>
+<button onclick="checkAnswer(false)">Elon Musk</button>
+<p id="result"></p>
+
+<script>
+function checkAnswer(isCorrect) {
+  let result = document.getElementById("result");
+
+  if (isCorrect) {
+    result.innerHTML = "✅ Правильно!";
+    result.style.color = "green";
+    result.className = "correct";
+  } else {
+    result.innerHTML = "❌ Неправильно!";
+    result.style.color = "red";
+    result.className = "wrong";
+  }
+}
+</script>
+</body>
